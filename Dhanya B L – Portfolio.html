@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhanya B L – ECE Student Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--surface:#fff;--text:#1e2235;--muted:#5f6680;--accent:#6c5ce7;--accent2:#00b8d9;--border:#e4e7f1;--shadow:0 8px 28px rgba(60,60,120,.09);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1220;--surface:#181c30;--text:#eef0fa;--muted:#a0a7c4;--accent:#8b7dff;--accent2:#22d3ee;--border:#262b45;--shadow:0 8px 28px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1220;--surface:#181c30;--text:#eef0fa;--muted:#a0a7c4;--accent:#8b7dff;--accent2:#22d3ee;--border:#262b45;--shadow:0 8px 28px rgba(0,0,0,.35);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 1.2rem Poppins,sans-serif;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:6px;align-items:center}
+.links a{padding:8px 12px;border-radius:10px;color:var(--muted);font-weight:500;font-size:.93rem;transition:.2s}
+.links a:hover,.links a.on{color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.btn-i{background:none;border:1px solid var(--border);border-radius:10px;width:40px;height:40px;cursor:pointer;color:var(--text);font-size:1.1rem}
+#menu{display:none}
+@media(max-width:760px){#menu{display:block}.links{position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--surface);padding:12px;border-bottom:1px solid var(--border);display:none}.links.open{display:flex}}
+.hero{padding:84px 0 64px;display:grid;gap:40px;grid-template-columns:1.2fr .8fr;align-items:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding:48px 0;text-align:center}.hero .cta{justify-content:center}}
+.eyebrow{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);margin:10px 0}
+.grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:520px}
+@media(max-width:820px){.hero p{margin:0 auto}}
+.cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:12px;font-weight:600;transition:.25s;border:1px solid var(--border)}
+.btn.p{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:0}
+.btn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.avatar{aspect-ratio:1;max-width:280px;margin:auto;width:100%;border-radius:36% 64% 60% 40%/45% 40% 60% 55%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font:700 5rem Poppins,sans-serif;color:#fff;box-shadow:var(--shadow);animation:morph 9s ease-in-out infinite}
+@keyframes morph{50%{border-radius:60% 40% 40% 60%/55% 60% 40% 45%}}
+section{padding:60px 0}
+.title{font-size:clamp(1.6rem,4vw,2.1rem);margin-bottom:8px}
+.title+.bar{width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent),var(--accent2));margin-bottom:32px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:24px;box-shadow:var(--shadow);transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--accent)}
+.ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px;background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.card h3{font-size:1.08rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{padding:6px 14px;border-radius:99px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);font-weight:600;font-size:.85rem}
+.line{border-left:3px solid var(--accent);padding-left:20px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+footer{text-align:center;padding:32px 0;color:var(--muted);border-top:1px solid var(--border);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">Dhanya B L</a>
+<div class="links" id="links">
+<a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+<button class="btn-i" id="theme" aria-label="Toggle theme">🌓</button>
+</div>
+<button class="btn-i" id="menu" aria-label="Menu">☰</button>
+</nav></div></header>
+
+<main class="wrap">
+<div class="hero" id="home">
+<div>
+<span class="eyebrow">ECE Engineering Student</span>
+<h1>Hi, I’m <span class="grad">Dhanya B L</span></h1>
+<p>Passionate about embedded systems, IoT and digital electronics. I love learning new technologies and bringing creative ideas to my team.</p>
+<div class="cta"><a class="btn p" href="#contact">Get in touch</a><a class="btn" href="https://github.com/14dhanya" target="_blank" rel="noopener">GitHub</a></div>
+</div>
+<div class="avatar" aria-hidden="true">DB</div>
+</div>
+
+<section id="about"><h2 class="title rv">About Me</h2><div class="bar"></div>
+<div class="grid">
+<div class="card rv"><div class="ic">🚀</div><h3>Initiative</h3><p>Takes initiative in learning new technologies and skills.</p></div>
+<div class="card rv"><div class="ic">💡</div><h3>Creativity</h3><p>Contributes creative ideas to projects and discussions.</p></div>
+<div class="card rv"><div class="ic">🤝</div><h3>Teamwork</h3><p>Co-operates with teams to achieve a common goal.</p></div>
+</div></section>
+
+<section id="education"><h2 class="title rv">Education</h2><div class="bar"></div>
+<div class="grid">
+<div class="card rv"><div class="ic">🎓</div><h3>Engineering – ECE</h3><p>Currently pursuing Electronics &amp; Communication Engineering.</p></div>
+<div class="card rv"><div class="ic">📘</div><h3>PUC</h3><p>Completed Pre-University Course.</p></div>
+<div class="card rv"><div class="ic">📗</div><h3>10th Standard</h3><p>Completed secondary education.</p></div>
+</div></section>
+
+<section id="skills"><h2 class="title rv">Skills &amp; Interests</h2><div class="bar"></div>
+<div class="grid">
+<div class="card rv"><div class="ic">💻</div><h3>Programming</h3><p>Working knowledge of these languages.</p><div class="tags"><span class="tag">C</span><span class="tag">Python</span><span class="tag">Java</span></div></div>
+<div class="card rv"><div class="ic">🔌</div><h3>Course</h3><p>Basic Electronics</p></div>
+<div class="card rv"><div class="ic">📡</div><h3>Field of Interest</h3><div class="tags"><span class="tag">Embedded Systems</span><span class="tag">IoT</span><span class="tag">Digital Electronics</span></div></div>
+</div></section>
+
+<section id="experience"><h2 class="title rv">Experience</h2><div class="bar"></div>
+<div class="card rv line"><div class="ic">⚡</div><h3>Electronics &amp; Digital Logic</h3><p>Worked on basic electronics and digital logic circuit concepts, and gained knowledge of reading and drawing circuit diagrams.</p></div>
+</section>
+
+<section id="activities"><h2 class="title rv">Activities &amp; Responsibility</h2><div class="bar"></div>
+<div class="grid">
+<div class="card rv"><div class="ic">🛠️</div><h3>Co-curricular</h3><p>Attended a technical workshop and took part in technical activities.</p></div>
+<div class="card rv"><div class="ic">👥</div><h3>Responsibility</h3><p>Co-operate with teams to achieve a goal.</p></div>
+</div></section>
+
+<section id="contact"><h2 class="title rv">Contact</h2><div class="bar"></div>
+<div class="grid">
+<a class="card rv" href="mailto:dhanyalakshmana@gmail.com"><div class="ic">✉️</div><h3>Email</h3><p>dhanyalakshmana@gmail.com</p></a>
+<a class="card rv" href="https://github.com/14dhanya" target="_blank" rel="noopener"><div class="ic">🐙</div><h3>GitHub</h3><p>14dhanya</p></a>
+<a class="card rv" href="https://www.linkedin.com/search/results/people/?keywords=Dhanya%20Lakshmana" target="_blank" rel="noopener"><div class="ic">🔗</div><h3>LinkedIn</h3><p>Dhanya Lakshmana</p></a>
+</div></section>
+</main>
+<footer>© <span id="yr"></span> Dhanya B L</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const links=document.getElementById('links');
+document.getElementById('menu').onclick=()=>links.classList.toggle('open');
+links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
+document.getElementById('theme').onclick=()=>{const r=document.documentElement,d=matchMedia('(prefers-color-scheme:dark)').matches;const cur=r.dataset.theme||(d?'dark':'light');r.dataset.theme=cur==='dark'?'light':'dark'};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const secs=[...document.querySelectorAll('main section')];
+addEventListener('scroll',()=>{let id='';secs.forEach(s=>{if(scrollY>=s.offsetTop-120)id=s.id});links.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))},{passive:true});
+</script>
+</body>
+</html>
